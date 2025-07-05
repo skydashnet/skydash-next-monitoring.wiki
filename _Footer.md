@@ -1,1 +1,1 @@
-Copyright © 2025 | SkydashNET 
+<p align=center> Copyright © 2025 | SkydashNET </p>
